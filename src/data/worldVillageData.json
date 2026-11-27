@@ -1,0 +1,910 @@
+{
+  "meta": {
+    "title": "もし世界が100人の村だったら",
+    "subtitle": "最新データで見る、世界の今",
+    "referenceDate": "2026年11月27日",
+    "dataYearRange": "収録統計対象年：2018年〜2025年（各公式機関の最新公開確定値・公式推計）",
+    "worldPopulation2024": 8161972573,
+    "worldPopulation2025": 8215424893,
+    "roundingPolicy": "100人換算の整数値は、各区分合計が100人となるよう最大剰余法（ハミルトン方式）または小数第1位での整合調整を行っています。正確な比率は併記の小数点表記をご参照ください。",
+    "licensingPolicy": "Ethnologueの有料詳細データは再配布ライセンス制限により非掲載とし、言語比率にはパブリックドメインのCIA World Factbook統計を使用（Ethnologueは公式統計ページへの参照リンクのみ提供）。確認できない指標は「データ未取得」と明記しています。"
+  },
+  "heroHighlights": [
+    {
+      "id": "pop",
+      "label": "世界総人口（2025年）",
+      "value": "82.2億人",
+      "subtext": "2024年UN基準: 81.6億人",
+      "color": "#0F2540"
+    },
+    {
+      "id": "water",
+      "label": "安全な飲み水を利用",
+      "value": "74 / 100人",
+      "subtext": "26人は安全な水にアクセスできず（2024年）",
+      "color": "#0891B2"
+    },
+    {
+      "id": "literacy",
+      "label": "読み書きができる成人",
+      "value": "88 / 100人",
+      "subtext": "対象: 15歳以上（2024年・UNESCO）",
+      "color": "#16A34A"
+    },
+    {
+      "id": "internet",
+      "label": "インターネット利用者",
+      "value": "74 / 100人",
+      "subtext": "約22億人がオフライン（2025年・ITU）",
+      "color": "#EA580C"
+    }
+  ],
+  "villagePresets": [
+    {
+      "id": "region",
+      "label": "地域別人口",
+      "description": "村の100人はどの大陸・地域で暮らしているか",
+      "dataYear": "2024年",
+      "sourceOrg": "国連 UN DESA (WPP 2024)",
+      "items": [
+        { "label": "アジア", "count": 59, "percentage": 58.89, "color": "#0F2540" },
+        { "label": "アフリカ", "count": 18, "percentage": 18.56, "color": "#EA580C" },
+        { "label": "ヨーロッパ", "count": 9, "percentage": 9.13, "color": "#0891B2" },
+        { "label": "中南米・カリブ海", "count": 8, "percentage": 8.13, "color": "#16A34A" },
+        { "label": "北米", "count": 5, "percentage": 4.72, "color": "#6366F1" },
+        { "label": "オセアニア", "count": 1, "percentage": 0.56, "color": "#D97706" }
+      ],
+      "roundingNote": "単純四捨五入合計は101人になるため、最大剰余法により合計100人に調整しています。"
+    },
+    {
+      "id": "income",
+      "label": "国の所得水準",
+      "description": "世界銀行の所得4区分ごとの住民構成",
+      "dataYear": "2025年",
+      "sourceOrg": "世界銀行 WDI",
+      "items": [
+        { "label": "高所得国", "count": 17, "percentage": 17.33, "color": "#0F2540" },
+        { "label": "高中所得国", "count": 38, "percentage": 37.48, "color": "#0891B2" },
+        { "label": "低中所得国", "count": 36, "percentage": 35.85, "color": "#F59E0B" },
+        { "label": "低所得国", "count": 9, "percentage": 9.34, "color": "#EA580C" }
+      ]
+    },
+    {
+      "id": "water",
+      "label": "安全な飲み水",
+      "description": "安全に管理された飲料水を利用できるか",
+      "dataYear": "2024年",
+      "sourceOrg": "WHO / UNICEF JMP",
+      "items": [
+        { "label": "利用できている", "count": 74, "percentage": 73.67, "color": "#0891B2" },
+        { "label": "安全管理された水を利用できず", "count": 26, "percentage": 26.33, "color": "#CBD5E1" }
+      ]
+    },
+    {
+      "id": "internet",
+      "label": "インターネット",
+      "description": "オンラインにつながっているか",
+      "dataYear": "2025年",
+      "sourceOrg": "ITU Facts & Figures 2025",
+      "items": [
+        { "label": "利用している", "count": 74, "percentage": 73.6, "color": "#16A34A" },
+        { "label": "オフライン（未利用）", "count": 26, "percentage": 26.4, "color": "#CBD5E1" }
+      ]
+    },
+    {
+      "id": "religion",
+      "label": "宗教構成",
+      "description": "信仰する宗教・無宗教の内訳（2020年推計）",
+      "dataYear": "2020年推計",
+      "sourceOrg": "Pew Research Center (2025年公表)",
+      "items": [
+        { "label": "キリスト教", "count": 29, "percentage": 28.8, "color": "#0F2540" },
+        { "label": "イスラム教", "count": 26, "percentage": 25.6, "color": "#16A34A" },
+        { "label": "無宗教", "count": 24, "percentage": 24.2, "color": "#64748B" },
+        { "label": "ヒンドゥー教", "count": 15, "percentage": 14.9, "color": "#EA580C" },
+        { "label": "仏教", "count": 4, "percentage": 4.1, "color": "#D97706" },
+        { "label": "その他の宗教", "count": 2, "percentage": 2.2, "color": "#0891B2" }
+      ],
+      "roundingNote": "ユダヤ教は0.2%（100人換算では0.2人・整数丸めで0人）のためピクトグラム上では0人となります。"
+    }
+  ],
+  "domains": {
+    "population": {
+      "regions": [
+        {
+          "id": "asia",
+          "label": "アジア",
+          "rawValue": 4806898000,
+          "rawDisplay": "48億0,690万人",
+          "percentage": 58.89,
+          "per100": 59,
+          "per100Exact": 58.89,
+          "color": "#0F2540"
+        },
+        {
+          "id": "africa",
+          "label": "アフリカ",
+          "rawValue": 1515141000,
+          "rawDisplay": "15億1,514万人",
+          "percentage": 18.56,
+          "per100": 18,
+          "per100Exact": 18.56,
+          "color": "#EA580C"
+        },
+        {
+          "id": "europe",
+          "label": "ヨーロッパ",
+          "rawValue": 745084000,
+          "rawDisplay": "7億4,508万人",
+          "percentage": 9.13,
+          "per100": 9,
+          "per100Exact": 9.13,
+          "color": "#0891B2"
+        },
+        {
+          "id": "lac",
+          "label": "中南米・カリブ海",
+          "rawValue": 663466000,
+          "rawDisplay": "6億6,347万人",
+          "percentage": 8.13,
+          "per100": 8,
+          "per100Exact": 8.13,
+          "color": "#16A34A"
+        },
+        {
+          "id": "na",
+          "label": "北米",
+          "rawValue": 385295000,
+          "rawDisplay": "3億8,530万人",
+          "percentage": 4.72,
+          "per100": 5,
+          "per100Exact": 4.72,
+          "color": "#6366F1"
+        },
+        {
+          "id": "oceania",
+          "label": "オセアニア",
+          "rawValue": 46089000,
+          "rawDisplay": "4,609万人",
+          "percentage": 0.56,
+          "per100": 1,
+          "per100Exact": 0.56,
+          "color": "#D97706"
+        }
+      ],
+      "regionsCitation": {
+        "sourceOrg": "国連経済社会局（UN DESA）World Population Prospects 2024",
+        "sourceUrl": "https://population.un.org/wpp/",
+        "dataYear": "2024年",
+        "publishedYear": "2024年7月",
+        "denominator": "2024年世界総人口（81億6,197万人 / 8,161,973千人）",
+        "estimateType": "推計値",
+        "methodology": "各国国勢調査・出生死亡登録に基づく年央人口推計（6地域合計を100として最大剰余法で整数配分）",
+        "notes": "2024年はWPP 2024の確定推計基準年（2025年以降は中位推計予測）。各地域の単純四捨五入は59+19+9+8+5+1=101人となるため、合計100人とする最大剰余法でアフリカを18人（18.56%）と表示しています。"
+      },
+      "regionsRoundingNote": "各地域の単純四捨五入の合計は101人となるため、100人のピクトグラムでは最大剰余法により合計100人に調整しています（アフリカ18.56%→18人、アジア58.89%→59人、北米4.72%→5人、オセアニア0.56%→1人）。",
+      "sexRatio": [
+        {
+          "id": "male",
+          "label": "男性",
+          "rawValue": 4129666789,
+          "rawDisplay": "約41億3,000万人",
+          "percentage": 50.27,
+          "per100": 50,
+          "per100Exact": 50.27,
+          "color": "#0F2540"
+        },
+        {
+          "id": "female",
+          "label": "女性",
+          "rawValue": 4085758104,
+          "rawDisplay": "約40億8,600万人",
+          "percentage": 49.73,
+          "per100": 50,
+          "per100Exact": 49.73,
+          "color": "#0891B2"
+        }
+      ],
+      "sexRatioCitation": {
+        "sourceOrg": "世界銀行 World Development Indicators（UN WPP 2024準拠）",
+        "sourceUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL.FE.ZS",
+        "dataYear": "2025年",
+        "denominator": "2025年世界総人口（82億1,542万人）",
+        "estimateType": "推計値",
+        "methodology": "SP.POP.TOTL.FE.ZS（49.73%）およびその補数（50.27%）から算出",
+        "notes": "世界全体では男性がわずかに多いですが、100人換算では四捨五入により男女とも50人ずつになります。"
+      },
+      "ageGroups": [
+        {
+          "id": "age_0_14",
+          "label": "0〜14歳（年少人口）",
+          "rawValue": 2005307795,
+          "rawDisplay": "約20億0,531万人",
+          "percentage": 24.41,
+          "per100": 24,
+          "per100Exact": 24.41,
+          "color": "#16A34A"
+        },
+        {
+          "id": "age_15_64",
+          "label": "15〜64歳（生産年齢人口）",
+          "rawValue": 5355513605,
+          "rawDisplay": "約53億5,551万人",
+          "percentage": 65.19,
+          "per100": 65,
+          "per100Exact": 65.19,
+          "color": "#0F2540"
+        },
+        {
+          "id": "age_65_plus",
+          "label": "65歳以上（老年人口）",
+          "rawValue": 854603493,
+          "rawDisplay": "約8億5,460万人",
+          "percentage": 10.40,
+          "per100": 10,
+          "per100Exact": 10.40,
+          "color": "#EA580C"
+        }
+      ],
+      "ageGroupsCitation": {
+        "sourceOrg": "世界銀行 World Development Indicators（UN WPP 2024準拠）",
+        "sourceUrl": "https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS",
+        "dataYear": "2025年",
+        "denominator": "2025年世界総人口（82億1,542万人）",
+        "estimateType": "推計値",
+        "methodology": "SP.POP.0014.TO.ZS / SP.POP.1564.TO.ZS / SP.POP.65UP.TO.ZS の各構成比",
+        "notes": "単純四捨五入の合計は24+65+10=99人となります（小数合計は100.00%）。地域別ではアフリカの0〜14歳比率が約40%と極めて若い一方、欧州の65歳以上比率は約21〜22%に達しています。"
+      },
+      "ageRoundingNote": "※四捨五入により合計が99人（24+65+10）となりますが、小数点表記の合計は100.00%（24.41%+65.19%+10.40%）です。",
+      "cards": [
+        {
+          "id": "pop_total_2025",
+          "title": "世界の総人口（最新推計）",
+          "headlineValue": "82億1,542万人",
+          "headlineUnit": "人",
+          "per100Display": "村の全員（100人）",
+          "summary": "2024年の81.6億人から増加を続けており、特にサハラ以南アフリカと南アジアが人口増加を牽引しています。",
+          "citation": {
+            "sourceOrg": "世界銀行 WDI (SP.POP.TOTL)",
+            "sourceUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+            "dataYear": "2025年",
+            "denominator": "全地球居住人口",
+            "estimateType": "推計値",
+            "methodology": "UN DESA WPP 2024に基づく世界銀行集計",
+            "notes": "国連WPP 2024の2024年基準人口は8,161,972,573人。"
+          }
+        }
+      ]
+    },
+    "income": {
+      "incomeGroups": [
+        {
+          "id": "high",
+          "label": "高所得国",
+          "sublabel": "1人当たりGNI $14,375超",
+          "rawValue": 1423739902,
+          "rawDisplay": "14億2,374万人",
+          "percentage": 17.33,
+          "per100": 17,
+          "per100Exact": 17.33,
+          "color": "#0F2540"
+        },
+        {
+          "id": "upper_middle",
+          "label": "高中所得国",
+          "sublabel": "1人当たりGNI $4,636〜$14,375",
+          "rawValue": 3078912188,
+          "rawDisplay": "30億7,891万人",
+          "percentage": 37.48,
+          "per100": 38,
+          "per100Exact": 37.48,
+          "color": "#0891B2"
+        },
+        {
+          "id": "lower_middle",
+          "label": "低中所得国",
+          "sublabel": "1人当たりGNI $1,176〜$4,635",
+          "rawValue": 2945282634,
+          "rawDisplay": "29億4,528万人",
+          "percentage": 35.85,
+          "per100": 36,
+          "per100Exact": 35.85,
+          "color": "#F59E0B"
+        },
+        {
+          "id": "low",
+          "label": "低所得国",
+          "sublabel": "1人当たりGNI $1,175以下",
+          "rawValue": 767490169,
+          "rawDisplay": "7億6,749万人",
+          "percentage": 9.34,
+          "per100": 9,
+          "per100Exact": 9.34,
+          "color": "#EA580C"
+        }
+      ],
+      "incomeGroupsCitation": {
+        "sourceOrg": "世界銀行 World Development Indicators",
+        "sourceUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+        "dataYear": "2025年",
+        "denominator": "2025年世界総人口（82億1,542万人）",
+        "estimateType": "推計値",
+        "methodology": "世界銀行アトラス法による1人当たりGNI基準（2025/2026年分類）に基づく4所得グループの人口合計",
+        "notes": "4区分合計は17+38+36+9=100人。高中所得国・低中所得国を合わせた「中所得国」だけで約73人（約60.2億人）を占めます。"
+      },
+      "povertyBrackets": [
+        {
+          "id": "pov_under_3",
+          "label": "1日 $3.00未満（極度の貧困）",
+          "rawValue": 824298368,
+          "rawDisplay": "8億2,430万人",
+          "percentage": 10.12,
+          "per100": 10,
+          "per100Exact": 10.12,
+          "color": "#DC2626"
+        },
+        {
+          "id": "pov_3_to_420",
+          "label": "1日 $3.00〜$4.20未満",
+          "rawValue": 658493262,
+          "rawDisplay": "6億5,849万人",
+          "percentage": 8.09,
+          "per100": 8,
+          "per100Exact": 8.09,
+          "color": "#EA580C"
+        },
+        {
+          "id": "pov_420_to_830",
+          "label": "1日 $4.20〜$8.30未満",
+          "rawValue": 2275316235,
+          "rawDisplay": "22億7,532万人",
+          "percentage": 27.95,
+          "per100": 28,
+          "per100Exact": 27.95,
+          "color": "#F59E0B"
+        },
+        {
+          "id": "pov_830_plus",
+          "label": "1日 $8.30以上",
+          "rawValue": 4383701080,
+          "rawDisplay": "43億8,370万人",
+          "percentage": 53.84,
+          "per100": 54,
+          "per100Exact": 53.84,
+          "color": "#0891B2"
+        }
+      ],
+      "povertyBracketsCitation": {
+        "sourceOrg": "世界銀行 Poverty and Inequality Platform (PIP)",
+        "sourceUrl": "https://pip.worldbank.org/",
+        "dataYear": "2024年",
+        "denominator": "2024年世界人口（81億4,181万人）",
+        "estimateType": "推計値",
+        "methodology": "2021年購買力平価（PPP）国際ドル基準の各貧困ライン（$3.00 / $4.20 / $8.30）の累積割合から階層別を算出",
+        "notes": "世界銀行は2021年PPP改定に伴い、国際貧困ラインを$2.15から$3.00/日へ更新しました。2025年nowcast推計では$3.00未満が9.95%（約8.17億人）です。"
+      },
+      "cumulativePoverty": [
+        {
+          "id": "cum_300",
+          "label": "極度の貧困ライン未満（$3.00/日未満）",
+          "rawValue": 824298368,
+          "rawDisplay": "8億2,430万人",
+          "percentage": 10.12,
+          "per100": 10,
+          "color": "#DC2626"
+        },
+        {
+          "id": "cum_420",
+          "label": "低中所得基準未満（$4.20/日未満）",
+          "rawValue": 1482791630,
+          "rawDisplay": "14億8,279万人",
+          "percentage": 18.21,
+          "per100": 18,
+          "color": "#EA580C"
+        },
+        {
+          "id": "cum_830",
+          "label": "高中所得基準未満（$8.30/日未満）",
+          "rawValue": 3758107865,
+          "rawDisplay": "37億5,811万人",
+          "percentage": 46.16,
+          "per100": 46,
+          "color": "#F59E0B"
+        }
+      ],
+      "cards": [
+        {
+          "id": "extreme_poverty",
+          "title": "極度の貧困で暮らす人（1日$3.00未満）",
+          "headlineValue": "10.1%",
+          "per100Display": "約10 / 100人",
+          "summary": "2021年PPP基準で1日3.00ドル未満で暮らす人は約8億2,430万人（2024年）。貧困層はサハラ以南アフリカや紛争地域に集中しています。",
+          "citation": {
+            "sourceOrg": "世界銀行 PIP",
+            "sourceUrl": "https://pip.worldbank.org/",
+            "dataYear": "2024年",
+            "denominator": "2024年世界人口（81.4億人）",
+            "estimateType": "推計値",
+            "methodology": "2021年PPP基準 国際貧困ライン（$3.00/日）",
+            "notes": "2025年nowcastは9.95%（8億1,694万人）。"
+          }
+        },
+        {
+          "id": "under_830",
+          "title": "1日$8.30未満で暮らす人",
+          "headlineValue": "46.2%",
+          "per100Display": "約46 / 100人",
+          "summary": "極度の貧困を脱しても、世界人口の半数近く（約37億5,811万人）は高中所得国の貧困基準である1日8.30ドル未満で生活しています。",
+          "citation": {
+            "sourceOrg": "世界銀行 PIP",
+            "sourceUrl": "https://pip.worldbank.org/",
+            "dataYear": "2024年",
+            "denominator": "2024年世界人口（81.4億人）",
+            "estimateType": "推計値",
+            "methodology": "2021年PPP基準 高中所得国ライン（$8.30/日）",
+            "notes": "旧2017年PPP基準の$6.85/日に相当する指標（2024年は38.32%）。"
+          }
+        }
+      ],
+      "averages": [
+        {
+          "id": "gdp_per_capita_nominal",
+          "title": "世界平均 1人当たりGDP（名目）",
+          "headlineValue": "US$14,406",
+          "per100Display": null,
+          "isAverageNotPer100": true,
+          "summary": "世界全体のGDPを総人口で割った名目値。高所得国と低所得国の経済規模の差を大きく反映した平均値です。",
+          "citation": {
+            "sourceOrg": "世界銀行 WDI (NY.GDP.PCAP.CD)",
+            "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+            "dataYear": "2025年",
+            "denominator": "2025年世界総人口",
+            "estimateType": "推計値",
+            "methodology": "名目GDP（現行米ドル）÷ 世界総人口",
+            "notes": "平均値であり「100人中の人数」には変換しません。"
+          }
+        },
+        {
+          "id": "gdp_per_capita_ppp",
+          "title": "世界平均 1人当たりGDP（購買力平価・PPP）",
+          "headlineValue": "25,704",
+          "headlineUnit": "国際ドル",
+          "per100Display": null,
+          "isAverageNotPer100": true,
+          "summary": "各国の物価水準の違いを調整（PPP換算）した1人当たりGDPの世界平均です。",
+          "citation": {
+            "sourceOrg": "世界銀行 WDI (NY.GDP.PCAP.PP.CD)",
+            "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.CD",
+            "dataYear": "2025年",
+            "denominator": "2025年世界総人口",
+            "estimateType": "推計値",
+            "methodology": "PPP換算GDP（現行国際ドル）÷ 世界総人口",
+            "notes": "平均値であり「100人中の人数」には変換しません。"
+          }
+        },
+        {
+          "id": "mean_daily_income",
+          "title": "世界平均 1日当たり所得・消費（2021 PPP）",
+          "headlineValue": "US$21.61",
+          "headlineUnit": "/ 日",
+          "per100Display": null,
+          "isAverageNotPer100": true,
+          "summary": "家計調査に基づく1人1日当たりの平均所得・消費額。少数の高所得層の存在により平均は押し上げられます。",
+          "citation": {
+            "sourceOrg": "世界銀行 PIP",
+            "sourceUrl": "https://pip.worldbank.org/",
+            "dataYear": "2024年",
+            "denominator": "2024年世界人口",
+            "estimateType": "推計値",
+            "methodology": "PIP世界集計の1日当たり平均値（2021年PPP国際ドル）",
+            "notes": "平均値のため人数換算対象外。2025年nowcast平均はUS$21.95/日。"
+          }
+        },
+        {
+          "id": "median_daily_income",
+          "title": "世界中央値 1日当たり所得・消費",
+          "headlineValue": "データ未取得",
+          "per100Display": null,
+          "isAverageNotPer100": true,
+          "isUnavailable": true,
+          "summary": "世界全体の正確な中央値（2021 PPP基準）は世界銀行PIPの集計API上で未公開のため、推測値を用いず未取得としています。ただし$8.30/日未満が46.16%であることから、中央値は$8.30よりやや上にあることが読み取れます。",
+          "citation": {
+            "sourceOrg": "世界銀行 PIP",
+            "sourceUrl": "https://pip.worldbank.org/",
+            "dataYear": "2024年",
+            "denominator": "2024年世界人口",
+            "estimateType": "未取得",
+            "methodology": "公式API（pip-grp）で世界集計の中央値フィールドが未提供",
+            "notes": "架空の数値で補完せず「データ未取得」として明記。"
+          }
+        }
+      ]
+    },
+    "health": {
+      "waterSanitationCards": [
+        {
+          "id": "safe_water",
+          "title": "安全に管理された飲料水の利用",
+          "headlineValue": "73.7%",
+          "per100Display": "約74 / 100人",
+          "summary": "自宅敷地内で必要なときに汚染のない水を得られる人は74人。残る26人（約21億人）は安全な飲み水にアクセスできていません。",
+          "citation": {
+            "sourceOrg": "WHO / UNICEF JMP（WDI SH.H2O.SMDW.ZS）",
+            "sourceUrl": "https://data.unicef.org/resources/jmp-report-2025/",
+            "dataYear": "2024年",
+            "publishedYear": "2025年",
+            "denominator": "2024年世界総人口",
+            "estimateType": "推計値",
+            "methodology": "JMP世帯調査・行政データ統合推計（敷地内・常時利用可・汚染なし）",
+            "notes": "うち約1.06億人は未処理の表層水（河川・池等）を直接飲用しています。"
+          }
+        },
+        {
+          "id": "safe_sanitation",
+          "title": "安全に管理された衛生設備の利用",
+          "headlineValue": "58.5%",
+          "per100Display": "約58 / 100人",
+          "summary": "他世帯と共有せず排泄物が適切に処理されるトイレ環境を持つ人は58人。一方、基礎的な設備すら使えない人や屋外排泄を含む約34億人（42人）が安全管理水準に達していません。",
+          "citation": {
+            "sourceOrg": "WHO / UNICEF JMP（WDI SH.STA.SMSS.ZS）",
+            "sourceUrl": "https://www.who.int/publications/m/item/progress-on-household-drinking-water--sanitation-and-hygiene-2000-2024--special-focus-on-inequalities",
+            "dataYear": "2024年",
+            "publishedYear": "2025年",
+            "denominator": "2024年世界総人口",
+            "estimateType": "推計値",
+            "methodology": "JMP衛生設備ラダー（Safely managed基準：58.495%）",
+            "notes": "「少なくとも基礎的な衛生設備（At least basic）」基準では82.16%（約82人）です。"
+          }
+        },
+        {
+          "id": "basic_sanitation",
+          "title": "少なくとも基礎的な衛生設備の利用",
+          "headlineValue": "82.2%",
+          "per100Display": "約82 / 100人",
+          "summary": "他世帯と共有しない改良型トイレ（下水処理の有無を問わない基礎水準）を利用できる人は82人です。",
+          "citation": {
+            "sourceOrg": "WHO / UNICEF JMP（WDI SH.STA.BASS.ZS）",
+            "sourceUrl": "https://www.who.int/publications/m/item/progress-on-household-drinking-water--sanitation-and-hygiene-2000-2024--special-focus-on-inequalities",
+            "dataYear": "2024年",
+            "denominator": "2024年世界総人口",
+            "estimateType": "推計値",
+            "methodology": "JMP基礎的衛生設備基準（82.16%）",
+            "notes": "安全に管理された衛生設備（58.5%）より広い基準です。"
+          }
+        }
+      ],
+      "waterBreakdown": [
+        { "id": "water_ok", "label": "安全に管理された飲料水を利用", "rawValue": null, "rawDisplay": "73.67%", "percentage": 73.67, "per100": 74, "color": "#0891B2" },
+        { "id": "water_no", "label": "安全に管理された水が未整備（約21億人）", "rawValue": 2100000000, "rawDisplay": "26.33%", "percentage": 26.33, "per100": 26, "color": "#CBD5E1" }
+      ],
+      "sanitationBreakdown": [
+        { "id": "san_safe", "label": "安全に管理された衛生設備", "rawValue": null, "rawDisplay": "58.50%", "percentage": 58.50, "per100": 58, "color": "#16A34A" },
+        { "id": "san_basic_only", "label": "基礎的設備のみ（安全処理なし）", "rawValue": null, "rawDisplay": "23.66%", "percentage": 23.66, "per100": 24, "color": "#F59E0B" },
+        { "id": "san_below", "label": "共有・未改良・屋外排泄", "rawValue": null, "rawDisplay": "17.84%", "percentage": 17.84, "per100": 18, "color": "#CBD5E1" }
+      ],
+      "immunizationCards": [
+        {
+          "id": "dtp3",
+          "title": "DTP3予防接種率（3種混合・3回目）",
+          "headlineValue": "84.8%",
+          "per100Display": "対象乳幼児100人中 約85人",
+          "summary": "ジフテリア・破傷風・百日咳ワクチンの3回目接種率。2025年推計でも85%で推移し、世界では約1,350万〜1,430万人の乳児が1回もワクチンを受けられていません。",
+          "citation": {
+            "sourceOrg": "WHO / UNICEF WUENIC（WDI SH.IMM.IDPT）",
+            "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/immunization-coverage",
+            "dataYear": "2024年（2025年速報も85%）",
+            "denominator": "生後12〜23か月の乳幼児（生存乳児）",
+            "estimateType": "推計値",
+            "methodology": "WHO/UNICEF各国予防接種率推計（WUENIC）",
+            "notes": "分母は世界総人口ではなく「生後12〜23か月児」です。"
+          }
+        },
+        {
+          "id": "mcv1",
+          "title": "麻しん（はしか）予防接種率（MCV1）",
+          "headlineValue": "84.3%",
+          "per100Display": "対象乳幼児100人中 約84人",
+          "summary": "生後12〜23か月児における麻しんワクチン1回目接種率。集団免疫に必要とされる95%水準には届いていません。",
+          "citation": {
+            "sourceOrg": "WHO / UNICEF WUENIC（WDI SH.IMM.MEAS）",
+            "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/immunization-coverage",
+            "dataYear": "2024年",
+            "denominator": "生後12〜23か月の乳幼児",
+            "estimateType": "推計値",
+            "methodology": "WHO/UNICEF各国予防接種率推計（WUENIC）",
+            "notes": "分母は全人口ではなく「生後12〜23か月児」です。"
+          }
+        }
+      ],
+      "averages": [
+        {
+          "id": "life_expectancy",
+          "title": "世界の平均寿命（出生時平均余命）",
+          "headlineValue": "73.5",
+          "headlineUnit": "歳",
+          "per100Display": null,
+          "isAverageNotPer100": true,
+          "summary": "2024年の世界全体の出生時平均余命は73.48歳。コロナ禍の一時的低下から回復傾向にあります。",
+          "citation": {
+            "sourceOrg": "世界銀行 WDI (SP.DYN.LE00.IN) / UN WPP",
+            "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+            "dataYear": "2024年",
+            "denominator": "2024年出生コホート",
+            "estimateType": "推計値",
+            "methodology": "各国の年齢別死亡率に基づく生命表推計",
+            "notes": "平均値であり「100人中の人数」には変換しません。"
+          }
+        }
+      ]
+    },
+    "education": {
+      "cards": [
+        {
+          "id": "adult_literacy",
+          "title": "成人識字率（15歳以上）",
+          "headlineValue": "87.7%",
+          "per100Display": "15歳以上100人中 約88人",
+          "summary": "15歳以上の成人のうち読み書きができる人は約88人。一方、世界では少なくとも7億3,900万人の成人が基礎的な読み書きを習得できておらず、その約3分の2が女性です。",
+          "citation": {
+            "sourceOrg": "UNESCO UIS（WDI SE.ADT.LITR.ZS）",
+            "sourceUrl": "https://www.unesco.org/en/literacy",
+            "dataYear": "2024年",
+            "denominator": "15歳以上の世界成人人口",
+            "estimateType": "推計値",
+            "methodology": "国勢調査・世帯調査に基づくUIS世界集計（87.74%）",
+            "notes": "対象は「15歳以上」に限定されています（全人口ではありません）。"
+          }
+        },
+        {
+          "id": "youth_literacy",
+          "title": "若年識字率（15〜24歳）",
+          "headlineValue": "93.1%",
+          "per100Display": "15〜24歳100人中 約93人",
+          "summary": "若い世代の識字率は93%を超えていますが、サハラ以南アフリカでは約79%にとどまるなど地域差が残っています。",
+          "citation": {
+            "sourceOrg": "UNESCO UIS（WDI SE.ADT.1524.LT.ZS）",
+            "sourceUrl": "https://www.unesco.org/en/literacy",
+            "dataYear": "2024年",
+            "denominator": "15〜24歳の世界若年人口",
+            "estimateType": "推計値",
+            "methodology": "UIS若年識字率推計（93.11%）",
+            "notes": "対象は「15〜24歳」です。"
+          }
+        },
+        {
+          "id": "out_of_school_total",
+          "title": "学校に通えていない子ども・若者",
+          "headlineValue": "2億7,300万人",
+          "per100Display": "後期中等学齢では約31 / 100人",
+          "summary": "2024年時点で世界中の約2億7,300万人の子ども・若者が学校に通えていません。低所得国では学齢人口の36%が不就学であるのに対し、高所得国では3%にとどまります。",
+          "citation": {
+            "sourceOrg": "UNESCO GEM Report 2026 / UIS",
+            "sourceUrl": "https://www.unesco.org/en/articles/more-children-out-school-7th-year-row-up-273-million",
+            "dataYear": "2024年",
+            "publishedYear": "2026年3月",
+            "denominator": "小学校・前期中等・後期中等学齢人口",
+            "estimateType": "モデル推計",
+            "methodology": "UISおよびGEM Reportの人口・就学データ統合モデル",
+            "notes": "段階別の詳細人数（7,800万/6,400万/1億3,000万人）は2023年改訂値（計2億7,200万人）時点の内訳。"
+          }
+        }
+      ],
+      "outOfSchoolByLevel": [
+        {
+          "id": "oos_primary",
+          "label": "小学校学齢期",
+          "sublabel": "約7,800万〜7,900万人（2023年改訂）",
+          "rawValue": 78000000,
+          "rawDisplay": "約11%",
+          "percentage": 11,
+          "per100": 11,
+          "color": "#0891B2"
+        },
+        {
+          "id": "oos_lower_sec",
+          "label": "前期中等（中学相当）",
+          "sublabel": "約6,400万人（2023年改訂）",
+          "rawValue": 64000000,
+          "rawDisplay": "約15%",
+          "percentage": 15,
+          "per100": 15,
+          "color": "#F59E0B"
+        },
+        {
+          "id": "oos_upper_sec",
+          "label": "後期中等（高校相当）",
+          "sublabel": "約1億3,000万人（2023年改訂）",
+          "rawValue": 130000000,
+          "rawDisplay": "約31%",
+          "percentage": 31,
+          "per100": 31,
+          "color": "#EA580C"
+        }
+      ],
+      "outOfSchoolCitation": {
+        "sourceOrg": "UNESCO UIS / Global Education Monitoring Report",
+        "sourceUrl": "https://www.unesco.org/gem-report/en/out-of-school-population-higher-previously-thought-%E2%80%93-and-rising",
+        "dataYear": "2023年（総数最新2024年は2億7,300万人）",
+        "publishedYear": "2025年〜2026年",
+        "denominator": "各教育段階の学齢人口（段階ごとに分母が異なるため合算不可）",
+        "estimateType": "モデル推計",
+        "methodology": "国連人口推計と行政・世帯調査を統合したUIS/GEMモデル",
+        "notes": "後期中等（高校相当）が不就学者全体の約半数を占めています。"
+      },
+      "disparityComparison": [
+        { "label": "学齢人口の不就学率（全体）", "lowIncomePct": 36, "highIncomePct": 3 },
+        { "label": "成人識字率（参考：低所得国 vs 世界）", "lowIncomePct": 69, "highIncomePct": 95 }
+      ]
+    },
+    "information": {
+      "cards": [
+        {
+          "id": "internet_users",
+          "title": "インターネット利用者",
+          "headlineValue": "73.6%",
+          "per100Display": "約74 / 100人",
+          "summary": "2025年時点で約60億人がインターネットを利用しています。一方で、依然として約22億人（26人）がオフラインのままです。",
+          "citation": {
+            "sourceOrg": "ITU Facts and Figures 2025 / WDI (IT.NET.USER.ZS)",
+            "sourceUrl": "https://www.itu.int/itu-d/reports/statistics/facts-figures-2025/",
+            "dataYear": "2025年",
+            "denominator": "2025年世界総人口",
+            "estimateType": "推計値",
+            "methodology": "ITU加盟国報告・家計調査に基づく過去3か月以内の利用割合推計",
+            "notes": "ITU報告書の丸め表記では「約74%〜75%（4人に3人）」と表現されます。WDI収録値は73.6%。"
+          }
+        },
+        {
+          "id": "mobile_ownership",
+          "title": "携帯電話所有率（10歳以上）",
+          "headlineValue": "82%",
+          "per100Display": "10歳以上100人中 約82人",
+          "summary": "世界の10歳以上のうち約82%が携帯電話を所有。ただし低所得国では53%にとどまり、女性は男性より所有率が約10%低い格差があります。",
+          "citation": {
+            "sourceOrg": "ITU Facts and Figures 2025",
+            "sourceUrl": "https://www.itu.int/itu-d/reports/statistics/facts-figures-2025/",
+            "dataYear": "2025年",
+            "denominator": "10歳以上の世界人口",
+            "estimateType": "推計値",
+            "methodology": "個人所有ベース（10歳以上）のITUグローバル推計",
+            "notes": "分母は全人口ではなく「10歳以上」です。"
+          }
+        },
+        {
+          "id": "5g_coverage",
+          "title": "5Gネットワーク人口カバー率",
+          "headlineValue": "55%",
+          "per100Display": "圏内人口 約55 / 100人",
+          "summary": "5G通信エリアは世界人口の55%をカバーしていますが、高所得国の84%に対し、低所得国ではわずか4%にとどまっています。",
+          "citation": {
+            "sourceOrg": "ITU Facts and Figures 2025",
+            "sourceUrl": "https://www.itu.int/itu-d/reports/statistics/facts-figures-2025/",
+            "dataYear": "2025年",
+            "denominator": "2025年世界総人口",
+            "estimateType": "推計値",
+            "methodology": "通信事業者の基地局エリアカバー人口推計",
+            "notes": "電波カバー率であり実際の5G契約・端末利用割合とは異なります。"
+          }
+        }
+      ],
+      "internetBreakdown": [
+        { "id": "net_on", "label": "インターネット利用（約60億人）", "rawValue": 6000000000, "rawDisplay": "73.6%", "percentage": 73.6, "per100": 74, "color": "#16A34A" },
+        { "id": "net_off", "label": "オフライン（約22億人）", "rawValue": 2200000000, "rawDisplay": "26.4%", "percentage": 26.4, "per100": 26, "color": "#CBD5E1" }
+      ],
+      "internetCitation": {
+        "sourceOrg": "ITU / 世界銀行 WDI (IT.NET.USER.ZS)",
+        "sourceUrl": "https://www.itu.int/itu-d/reports/statistics/facts-figures-2025/",
+        "dataYear": "2025年",
+        "denominator": "2025年世界総人口",
+        "estimateType": "推計値",
+        "methodology": "ITU Facts and Figures 2025およびWDI収録データ",
+        "notes": "高所得国では94.2%、低所得国では23.4%と約4倍の格差があります。"
+      },
+      "divideMetrics": [
+        { "metric": "インターネット利用率", "worldPct": 73.6, "highIncomePct": 94.2, "lowIncomePct": 23.4, "denominator": "総人口" },
+        { "metric": "携帯電話所有率（10歳以上）", "worldPct": 82, "highIncomePct": 95, "lowIncomePct": 53, "denominator": "10歳以上人口（高所得国は95%超）" },
+        { "metric": "5G人口カバー率", "worldPct": 55, "highIncomePct": 84, "lowIncomePct": 4, "denominator": "総人口" }
+      ]
+    },
+    "religion": {
+      "groups": [
+        { "id": "christian", "label": "キリスト教", "rawValue": 2300000000, "rawDisplay": "約23億人", "percentage": 28.8, "per100": 29, "per100Exact": 28.8, "color": "#0F2540" },
+        { "id": "muslim", "label": "イスラム教", "rawValue": 2000000000, "rawDisplay": "約20億人", "percentage": 25.6, "per100": 26, "per100Exact": 25.6, "color": "#16A34A" },
+        { "id": "unaffiliated", "label": "無宗教", "sublabel": "無神論・不可知論・特定の宗教なし", "rawValue": 1900000000, "rawDisplay": "約19億人", "percentage": 24.2, "per100": 24, "per100Exact": 24.2, "color": "#64748B" },
+        { "id": "hindu", "label": "ヒンドゥー教", "rawValue": 1200000000, "rawDisplay": "約12億人", "percentage": 14.9, "per100": 15, "per100Exact": 14.9, "color": "#EA580C" },
+        { "id": "buddhist", "label": "仏教", "rawValue": 324000000, "rawDisplay": "約3億2,400万人", "percentage": 4.1, "per100": 4, "per100Exact": 4.1, "color": "#D97706" },
+        { "id": "other_religion", "label": "その他の宗教", "sublabel": "民俗宗教・シク教・道教・神道等", "rawValue": null, "rawDisplay": "2.2%（約1.7億人規模）", "percentage": 2.2, "per100": 2, "per100Exact": 2.2, "color": "#0891B2" },
+        { "id": "jewish", "label": "ユダヤ教", "rawValue": 14800000, "rawDisplay": "約1,480万人", "percentage": 0.2, "per100": 0, "per100Exact": 0.2, "color": "#8B5CF6" }
+      ],
+      "citation": {
+        "sourceOrg": "Pew Research Center",
+        "sourceUrl": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+        "dataYear": "2020年推計",
+        "publishedYear": "2025年6月",
+        "denominator": "2020年世界総人口（約78億9,000万人）",
+        "estimateType": "推計値",
+        "methodology": "201か国・地域の2,700超の国勢調査・住民登録・世論調査データを統合した宗教人口推計",
+        "notes": "公表は2025年6月ですが、推計対象年は2020年です。7区分の四捨五入合計は29+26+24+15+4+2+0=100人（ユダヤ教は0.2人のため整数表記では0人）。"
+      },
+      "cards": [
+        {
+          "id": "religion_year_notice",
+          "title": "宗教別構成（推計対象年：2020年）",
+          "headlineValue": "75.8%",
+          "per100Display": "信仰あり約76人 / 無宗教約24人",
+          "summary": "世界人口の75.8%がいずれかの宗教を信仰し、24.2%（約19億人）は特定の宗教に属していません。2010〜2020年ではイスラム教が3.47億人増で最も急速に拡大し、無宗教もキリスト教からの離脱等により増加しました。",
+          "citation": {
+            "sourceOrg": "Pew Research Center",
+            "sourceUrl": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+            "dataYear": "2020年推計",
+            "publishedYear": "2025年6月",
+            "denominator": "2020年世界人口（78.9億人）",
+            "estimateType": "推計値",
+            "methodology": "Pew-Templeton Global Religious Futures推計",
+            "notes": "宗教統計は10年周期の国勢調査ベースのため、2025年発表報告でも基準年は2020年です。"
+          }
+        }
+      ]
+    },
+    "language": {
+      "nativeLanguages": [
+        { "id": "cmn", "label": "中国語（官話）", "rawValue": null, "rawDisplay": "12.3%", "percentage": 12.3, "per100": 12, "per100Exact": 12.3, "color": "#0F2540" },
+        { "id": "spa", "label": "スペイン語", "rawValue": null, "rawDisplay": "6.0%", "percentage": 6.0, "per100": 6, "per100Exact": 6.0, "color": "#EA580C" },
+        { "id": "eng", "label": "英語", "rawValue": null, "rawDisplay": "5.1%", "percentage": 5.1, "per100": 5, "per100Exact": 5.1, "color": "#0891B2" },
+        { "id": "ara", "label": "アラビア語", "rawValue": null, "rawDisplay": "5.1%", "percentage": 5.1, "per100": 5, "per100Exact": 5.1, "color": "#16A34A" },
+        { "id": "hin", "label": "ヒンディー語", "rawValue": null, "rawDisplay": "3.5%", "percentage": 3.5, "per100": 4, "per100Exact": 3.5, "color": "#D97706" },
+        { "id": "ben", "label": "ベンガル語", "rawValue": null, "rawDisplay": "3.3%", "percentage": 3.3, "per100": 3, "per100Exact": 3.3, "color": "#6366F1" },
+        { "id": "por", "label": "ポルトガル語", "rawValue": null, "rawDisplay": "3.0%", "percentage": 3.0, "per100": 3, "per100Exact": 3.0, "color": "#0D9488" },
+        { "id": "rus", "label": "ロシア語", "rawValue": null, "rawDisplay": "2.1%", "percentage": 2.1, "per100": 2, "per100Exact": 2.1, "color": "#475569" },
+        { "id": "jpn", "label": "日本語", "rawValue": null, "rawDisplay": "1.7%", "percentage": 1.7, "per100": 2, "per100Exact": 1.7, "color": "#E11D48" },
+        { "id": "pnb", "label": "西パンジャーブ語", "rawValue": null, "rawDisplay": "1.3%", "percentage": 1.3, "per100": 1, "per100Exact": 1.3, "color": "#8B5CF6" },
+        { "id": "jav", "label": "ジャワ語", "rawValue": null, "rawDisplay": "1.1%", "percentage": 1.1, "per100": 1, "per100Exact": 1.1, "color": "#14B8A6" },
+        { "id": "other_lang", "label": "その他の数千の言語", "rawValue": null, "rawDisplay": "55.5%", "percentage": 55.5, "per100": 56, "per100Exact": 55.5, "color": "#94A3B8" }
+      ],
+      "nativeCitation": {
+        "sourceOrg": "CIA World Factbook（パブリックドメイン統計）",
+        "sourceUrl": "https://en.wikipedia.org/wiki/List_of_languages_by_number_of_native_speakers",
+        "dataYear": "2018年推計",
+        "denominator": "世界総人口（第一言語＝母語 L1 のみ集計）",
+        "estimateType": "推計値",
+        "methodology": "第二言語（L2）を除外した母語（L1）世界人口シェア。全12区分の四捨五入合計は100人。",
+        "notes": "Ethnologue最新版の有料詳細データは再配布ライセンス制限（転載禁止）により本ダッシュボードには収録せず、公式公開ページ（https://www.ethnologue.com/statistics/）へのリンクのみ提供しています。"
+      },
+      "nativeRoundingNote": "※母語（L1）のみで集計しているため、第二言語話者との重複はありません。各言語の四捨五入合計は12+6+5+5+4+3+3+2+2+1+1+56=100人です。",
+      "l1VsTotalComparison": [
+        { "language": "英語", "l1Pct": 5.1, "totalPct": 18.8, "l1Per100": 5, "totalPer100": 19 },
+        { "language": "中国語（官話）", "l1Pct": 12.3, "totalPct": 13.8, "l1Per100": 12, "totalPer100": 14 },
+        { "language": "ヒンディー語", "l1Pct": 3.5, "totalPct": 7.5, "l1Per100": 4, "totalPer100": 8 },
+        { "language": "スペイン語", "l1Pct": 6.0, "totalPct": 6.9, "l1Per100": 6, "totalPer100": 7 }
+      ],
+      "l1VsTotalCitation": {
+        "sourceOrg": "CIA World Factbook（パブリックドメイン統計）",
+        "sourceUrl": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+        "dataYear": "2018年（L1）/ 2022年（L1+L2）",
+        "denominator": "世界総人口",
+        "estimateType": "推計値",
+        "methodology": "母語のみ（L1）と、母語＋第二言語（L1+L2）の対比",
+        "notes": "英語は母語話者（L1）では5.1%（世界3位）ですが、第二言語を含めると18.8%（世界1位）へ急増します。"
+      },
+      "cards": [
+        {
+          "id": "ethnologue_license_card",
+          "title": "Ethnologue 有料版詳細データ（最新L1実数）",
+          "headlineValue": "データ未取得（非掲載）",
+          "per100Display": null,
+          "isUnavailable": true,
+          "summary": "Ethnologue（第29版・2026年）の有料・ウェブサイト詳細統計データは利用規約および再配布ライセンス上の制限により本サイトでの再公開を行っていません。最新概要は出典リンク先にて直接ご確認いただけます。",
+          "citation": {
+            "sourceOrg": "Ethnologue（参照リンクのみ）",
+            "sourceUrl": "https://www.ethnologue.com/statistics/",
+            "dataYear": "—",
+            "denominator": "世界総人口",
+            "estimateType": "未取得",
+            "methodology": "再配布ライセンス確認に基づき非掲載",
+            "notes": "利用規約（General Terms of Use）により許諾なきデータ複製・再配布が禁止されています。"
+          }
+        }
+      ]
+    }
+  }
+}
